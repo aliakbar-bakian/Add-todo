@@ -26,9 +26,7 @@ A simple and practical Todo List application that saves your tasks in the browse
 4. Click "Add" button or press Enter
 5. Click on a task to mark it as completed
 6. Click the delete icon to remove a task
-## Support
 
-For support, email fake@fake.com or join our Slack channel.
 
 
 ## 📱 Responsive Design
